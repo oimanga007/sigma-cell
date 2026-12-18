@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1265d8">
+  <meta name="description" content="Confira celulares, carregadores, fones e acessórios na Pontto Cell.">
+  <title>Produtos | Pontto Cell</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html"><span class="brand-mark">P</span><span>Pontto<span class="brand-blue">Cell</span><small>ASSISTÊNCIA TÉCNICA</small></span></a>
+    <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    <nav class="nav"><a href="index.html">Início</a><a href="index.html#servicos">Serviços</a><a class="active" href="produtos.html">Produtos</a><a href="index.html#contato" class="nav-cta">Fale conosco</a></nav>
+  </header>
+
+  <button class="cart-open cart-fixed" id="cart-open" aria-label="Abrir carrinho">Carrinho <span id="cart-count">0</span></button>
+  <main class="products-main">
+    <section class="products-hero">
+      <span class="eyebrow">VITRINE PONTTO CELL</span>
+      <h1>Produtos para o seu dia a dia<span>.</span></h1>
+      <p>Confira nossa seleção de celulares, carregadores, fones e acessórios.</p>
+      <div class="products-search"><span>⌕</span><input id="product-search" type="search" placeholder="Buscar produto..."></div>
+    </section>
+
+    <section class="section catalog-section">
+      <div class="catalog-top"><div><span class="eyebrow">NOSSA VITRINE</span><h2>Encontre o que procura</h2></div></div>
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="celulares">Celulares</button>
+        <button class="filter-btn" data-filter="carregadores">Carregadores</button>
+        <button class="filter-btn" data-filter="fones">Fones</button>
+        <button class="filter-btn" data-filter="acessorios">Acessórios</button>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="celulares" data-name="Smartphone Galaxy A15">
+          <div class="product-image"><span class="product-tag">Celular</span><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=80" alt="Smartphone"></div><div class="product-info"><small>CELULARES</small><h3>Smartphone Galaxy A15</h3><div class="product-bottom"><strong>R$ 899,90</strong><button class="add-cart" data-name="Smartphone Galaxy A15" data-price="899.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="celulares" data-name="Smartphone Galaxy A25">
+          <div class="product-image"><span class="product-tag">Celular</span><img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=600&q=80" alt="Celular moderno"></div><div class="product-info"><small>CELULARES</small><h3>Smartphone Galaxy A25</h3><div class="product-bottom"><strong>R$ 1.199,90</strong><button class="add-cart" data-name="Smartphone Galaxy A25" data-price="1199.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="celulares" data-name="iPhone 11">
+          <div class="product-image"><span class="product-tag">Celular</span><img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=600&q=80" alt="Smartphone"></div><div class="product-info"><small>CELULARES</small><h3>iPhone 11</h3><div class="product-bottom"><strong>R$ 1.699,90</strong><button class="add-cart" data-name="iPhone 11" data-price="1699.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="celulares" data-name="Moto G54">
+          <div class="product-image"><span class="product-tag">Celular</span><img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=600&q=80" alt="Smartphone"></div><div class="product-info"><small>CELULARES</small><h3>Moto G54</h3><div class="product-bottom"><strong>R$ 999,90</strong><button class="add-cart" data-name="Moto G54" data-price="999.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="celulares" data-name="Redmi Note 13">
+          <div class="product-image"><span class="product-tag">Celular</span><img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=600&q=80" alt="Smartphone"></div><div class="product-info"><small>CELULARES</small><h3>Redmi Note 13</h3><div class="product-bottom"><strong>R$ 1.099,90</strong><button class="add-cart" data-name="Redmi Note 13" data-price="1099.90">Adicionar +</button></div></div>
+        </article>
+
+        <article class="product-card" data-category="carregadores" data-name="Carregador USB-C 20W">
+          <div class="product-image"><span class="product-tag">Carregador</span><img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80" alt="Carregador de celular"></div><div class="product-info"><small>CARREGADORES</small><h3>Carregador USB-C 20W</h3><div class="product-bottom"><strong>R$ 69,90</strong><button class="add-cart" data-name="Carregador USB-C 20W" data-price="69.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="carregadores" data-name="Carregador Turbo 25W">
+          <div class="product-image"><span class="product-tag">Carregador</span><img src="https://images.unsplash.com/photo-1609592424835-3f1b7b5b1f12?auto=format&fit=crop&w=600&q=80" alt="Carregador branco"></div><div class="product-info"><small>CARREGADORES</small><h3>Carregador Turbo 25W</h3><div class="product-bottom"><strong>R$ 79,90</strong><button class="add-cart" data-name="Carregador Turbo 25W" data-price="79.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="carregadores" data-name="Cabo USB-C">
+          <div class="product-image"><span class="product-tag">Cabo</span><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80" alt="Cabo para celular"></div><div class="product-info"><small>CARREGADORES</small><h3>Cabo USB-C</h3><div class="product-bottom"><strong>R$ 29,90</strong><button class="add-cart" data-name="Cabo USB-C" data-price="29.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="carregadores" data-name="Carregador para celular">
+          <div class="product-image"><span class="product-tag">Carregador</span><img src="https://images.unsplash.com/photo-1615526675159-e248c3021d3f?auto=format&fit=crop&w=600&q=80" alt="Carregador para smartphone"></div><div class="product-info"><small>CARREGADORES</small><h3>Carregador para celular</h3><div class="product-bottom"><strong>R$ 49,90</strong><button class="add-cart" data-name="Carregador para celular" data-price="49.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="carregadores" data-name="Carregador sem fio">
+          <div class="product-image"><span class="product-tag">Carregador</span><img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=600&q=80" alt="Carregador sem fio"></div><div class="product-info"><small>CARREGADORES</small><h3>Carregador sem fio</h3><div class="product-bottom"><strong>R$ 99,90</strong><button class="add-cart" data-name="Carregador sem fio" data-price="99.90">Adicionar +</button></div></div>
+        </article>
+
+        <article class="product-card" data-category="fones" data-name="Fone Bluetooth">
+          <div class="product-image"><span class="product-tag">Fone</span><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" alt="Fone de ouvido"></div><div class="product-info"><small>FONES</small><h3>Fone Bluetooth</h3><div class="product-bottom"><strong>R$ 89,90</strong><button class="add-cart" data-name="Fone Bluetooth" data-price="89.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="fones" data-name="Fone TWS">
+          <div class="product-image"><span class="product-tag">Fone</span><img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=600&q=80" alt="Fone sem fio"></div><div class="product-info"><small>FONES</small><h3>Fone TWS</h3><div class="product-bottom"><strong>R$ 119,90</strong><button class="add-cart" data-name="Fone TWS" data-price="119.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="fones" data-name="Headset Gamer">
+          <div class="product-image"><span class="product-tag">Fone</span><img src="https://images.unsplash.com/photo-1599669454699-248893623440?auto=format&fit=crop&w=600&q=80" alt="Headset gamer"></div><div class="product-info"><small>FONES</small><h3>Headset Gamer</h3><div class="product-bottom"><strong>R$ 159,90</strong><button class="add-cart" data-name="Headset Gamer" data-price="159.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="fones" data-name="Fone com fio">
+          <div class="product-image"><span class="product-tag">Fone</span><img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=600&q=80" alt="Fone com fio"></div><div class="product-info"><small>FONES</small><h3>Fone com fio</h3><div class="product-bottom"><strong>R$ 34,90</strong><button class="add-cart" data-name="Fone com fio" data-price="34.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="fones" data-name="Fone esportivo">
+          <div class="product-image"><span class="product-tag">Fone</span><img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=600&q=80" alt="Fone de ouvido"></div><div class="product-info"><small>FONES</small><h3>Fone esportivo</h3><div class="product-bottom"><strong>R$ 69,90</strong><button class="add-cart" data-name="Fone esportivo" data-price="69.90">Adicionar +</button></div></div>
+        </article>
+
+        <article class="product-card" data-category="acessorios" data-name="Capa protetora">
+          <div class="product-image"><span class="product-tag">Acessório</span><img src="https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=600&q=80" alt="Capas de celular"></div><div class="product-info"><small>ACESSÓRIOS</small><h3>Capa protetora</h3><div class="product-bottom"><strong>R$ 29,90</strong><button class="add-cart" data-name="Capa protetora" data-price="29.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="acessorios" data-name="Película de vidro">
+          <div class="product-image"><span class="product-tag">Acessório</span><img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=600&q=80" alt="Película protetora"></div><div class="product-info"><small>ACESSÓRIOS</small><h3>Película de vidro</h3><div class="product-bottom"><strong>R$ 19,90</strong><button class="add-cart" data-name="Película de vidro" data-price="19.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="acessorios" data-name="Cabo Lightning">
+          <div class="product-image"><span class="product-tag">Acessório</span><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80" alt="Cabo para celular"></div><div class="product-info"><small>ACESSÓRIOS</small><h3>Cabo Lightning</h3><div class="product-bottom"><strong>R$ 39,90</strong><button class="add-cart" data-name="Cabo Lightning" data-price="39.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="acessorios" data-name="Pop socket">
+          <div class="product-image"><span class="product-tag">Acessório</span><img src="https://images.unsplash.com/photo-1523206489230-c012c64b2b48?auto=format&fit=crop&w=600&q=80" alt="Acessório para smartphone"></div><div class="product-info"><small>ACESSÓRIOS</small><h3>Suporte Pop Socket</h3><div class="product-bottom"><strong>R$ 14,90</strong><button class="add-cart" data-name="Suporte Pop Socket" data-price="14.90">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="acessorios" data-name="Power bank">
+          <div class="product-image"><span class="product-tag">Acessório</span><img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=600&q=80" alt="Bateria portátil"></div><div class="product-info"><small>ACESSÓRIOS</small><h3>Power bank</h3><div class="product-bottom"><strong>R$ 119,90</strong><button class="add-cart" data-name="Power bank" data-price="119.90">Adicionar +</button></div></div>
+        </article>
+      </div>
+      <p class="catalog-disclaimer">* Produtos, imagens e preços ilustrativos para demonstração. Confirme disponibilidade e valores pelo WhatsApp.</p>
+    </section>
+  </main>
+
+  <div class="cart-overlay" id="cart-overlay">
+    <aside class="cart-panel">
+      <div class="cart-header"><div><span class="eyebrow">SUA SELEÇÃO</span><h2>Meu carrinho</h2></div><button id="cart-close" aria-label="Fechar carrinho">×</button></div>
+      <div class="cart-items" id="cart-items"><p class="cart-empty">Seu carrinho está vazio.</p></div>
+      <div class="cart-footer"><div class="cart-total"><span>Total estimado</span><strong id="cart-total">R$ 0,00</strong></div><button class="btn btn-primary form-submit" id="send-order">Enviar pedido pelo WhatsApp →</button><small>O pedido será enviado para confirmação de disponibilidade.</small></div>
+    </aside>
+  </div>
+
+  <footer class="footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">P</span><span>Pontto<span class="brand-blue">Cell</span><small>ASSISTÊNCIA TÉCNICA</small></span></a><p>© <span class="year"></span> Pontto Cell. Todos os direitos reservados.</p><a href="index.html">Voltar ao início →</a></footer>
+  <a class="whatsapp-float" href="https://wa.me/5511951042831" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.37L3.4 28.6l6.38-1.67A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-2 0-3.96-.54-5.67-1.57l-.4-.24-3.78.99 1.01-3.68-.26-.42a10.4 10.4 0 1 1 9.1 4.92Zm5.72-7.79c-.31-.16-1.83-.9-2.12-1-.28-.1-.49-.16-.7.16-.2.31-.8 1-1 1.2-.18.2-.36.23-.67.08-.31-.16-1.3-.48-2.48-1.52-.92-.82-1.54-1.83-1.72-2.14-.18-.31-.02-.48.14-.64.14-.14.31-.36.46-.54.15-.18.2-.31.3-.52.1-.2.05-.39-.03-.54-.08-.16-.7-1.68-.96-2.3-.25-.6-.5-.52-.7-.53h-.6c-.2 0-.54.08-.82.39-.28.31-1.08 1.05-1.08 2.56s1.1 2.97 1.25 3.17c.15.2 2.16 3.3 5.23 4.62.73.31 1.3.5 1.74.64.73.23 1.4.2 1.93.12.59-.09 1.83-.75 2.09-1.48.26-.72.26-1.34.18-1.47-.08-.13-.28-.2-.59-.36Z"/></svg></a>
+</body>
+</html>
